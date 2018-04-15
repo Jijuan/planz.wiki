@@ -1,1 +1,1 @@
-Welcome to the planz wiki!
+[PLANZ]
